@@ -3,42 +3,128 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="GitHub Pages로 만든 주식친구 사이트입니다.">
+  <meta name="description" content="지호넷 공식 웹사이트 - 주식친구, 세실검, 뽑아줘, 상식톡톡, 소르테, 날씨탐정">
   <title>지호넷 - 공식 웹사이트</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141821;
+      --line: #232938;
+      --text: #e9ecf2;
+      --sub: #8b93a7;
+      --accent: #4f8cff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 96px 0 64px;
+      text-align: center;
+      background: radial-gradient(ellipse at top, rgba(79,140,255,0.18), transparent 60%);
+    }
+    header h1 { font-size: 44px; font-weight: 800; letter-spacing: -1px; }
+    header p { margin-top: 12px; color: var(--sub); font-size: 17px; }
+    .badge-row { margin-top: 28px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .pill {
+      display: inline-block; padding: 10px 18px; border-radius: 999px;
+      border: 1px solid var(--line); color: var(--text); text-decoration: none;
+      font-size: 14px; font-weight: 600; transition: .2s;
+    }
+    .pill:hover { border-color: var(--accent); color: var(--accent); }
+    h2 { font-size: 22px; font-weight: 700; margin-bottom: 20px; }
+    section { padding: 32px 0 64px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+      padding: 24px; display: flex; flex-direction: column; transition: .2s;
+    }
+    .card:hover { transform: translateY(-3px); border-color: #34405a; }
+    .card h3 { font-size: 19px; font-weight: 700; }
+    .card p { color: var(--sub); font-size: 14px; margin: 8px 0 20px; flex: 1; }
+    .links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      font-size: 13px; font-weight: 600; padding: 8px 14px; border-radius: 10px;
+      text-decoration: none; color: #fff; background: #222a3a; transition: .2s;
+    }
+    .btn:hover { background: var(--accent); }
+    footer {
+      border-top: 1px solid var(--line); padding: 28px 0; text-align: center;
+      color: var(--sub); font-size: 13px;
+    }
+  </style>
 </head>
 <body>
-  <header style="text-align: center; padding: 20px;">
-    <h1>지호넷</h1>
-    <p>GitHub Pages로 제작된 공식 웹사이트입니다.</p>
+  <header>
+    <div class="wrap">
+      <h1>지호넷</h1>
+      <p>일상에 필요한 앱을 만듭니다.</p>
+      <div class="badge-row">
+        <a class="pill" href="https://play.google.com/store/apps/dev?id=4957754779165981820&hl=ko" target="_blank">Google Play</a>
+        <a class="pill" href="https://apps.apple.com/kr/developer/seungmin-baek/id6848154040" target="_blank">App Store</a>
+      </div>
+    </div>
   </header>
-  <main style="text-align: center;">
-    <section style="margin: 20px;">
-      <h2>사이트 링크</h2>
-      <p>
-        <a href="https://play.google.com/store/apps/details?id=com.jihonet.pickme&hl=ko" target="_blank" 
-           style="font-size: 18px; text-decoration: none; color: blue;">
-          뽑아줘 다운로드하기
-        </a>
-      </p>
-       <p>
-        <a href="https://play.google.com/store/apps/details?id=com.jihonet.globalrealtimesearch&hl=ko" target="_blank" 
-           style="font-size: 18px; text-decoration: none; color: blue;">
-          세실검 다운로드하기
-        </a>
-      </p>
-    </section>
-    <section style="margin: 20px;">
-      <h2>Google Play 스토어에서 보기</h2>
-      <p>
-        <a href="https://play.google.com/store/apps/dev?id=4957754779165981820&hl=ko" target="_blank"
-           style="font-size: 18px; text-decoration: none; color: green;">
-          Google Play 스토어 바로가기
-        </a>
-      </p>
+
+  <main class="wrap">
+    <section>
+      <h2>Apps</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>주식친구</h3>
+          <p>AI 종목분석, 급등주·테마주, 공시알림</p>
+          <div class="links">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.jihonet.stockfriend" target="_blank">Google Play</a>
+            <a class="btn" href="https://apps.apple.com/kr/app/id6848154037" target="_blank">App Store</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>세실검</h3>
+          <p>실시간 검색어 순위, 실검 위젯, 이슈 뉴스</p>
+          <div class="links">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.jihonet.globalrealtimesearch" target="_blank">Google Play</a>
+            <a class="btn" href="https://apps.apple.com/kr/app/id6848734950" target="_blank">App Store</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>뽑아줘</h3>
+          <p>룰렛, 사다리타기, 제비뽑기, 점심메뉴 추천</p>
+          <div class="links">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.jihonet.pickme" target="_blank">Google Play</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>상식톡톡</h3>
+          <p>상식 퀴즈, 일반상식 문제</p>
+          <div class="links">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.jihonet.sangsiktoktok" target="_blank">Google Play</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>소르테</h3>
+          <p>AI 타로, 사주, 해몽</p>
+          <div class="links">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.jihonet.sorte" target="_blank">Google Play</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>날씨탐정</h3>
+          <p>텍스트로 제공하는 날씨</p>
+          <div class="links">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.jihonet.weatherseeker" target="_blank">Google Play</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
-  <footer style="text-align: center; margin-top: 40px; padding: 10px; background-color: #f9f9f9;">
-    <p>&copy; 2025 뽑아줘 All rights reserved.</p>
-  </footer>
+
+  <footer>&copy; 2026 지호넷. All rights reserved.</footer>
 </body>
 </html>
